@@ -7,15 +7,15 @@ catalog:
   '@babel/types': ^7.29.11
   'entities': '^7.0.1'
   'estree-walker': ^2.0.2
-  'vite': npm:@voidzero-dev/vite-plus-core@1.1.0
+  'vite': npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
   '@vitejs/plugin-vue': ^6.0.11
   'magic-string': ^0.30.21
   'source-map-js': ^1.2.3
-  vitest: 5.0.3
-  vite-plus: 1.1.0
-  '@vitest/browser-playwright': 5.0.3
-  '@vitest/coverage-v8': 5.0.3
-  '@vitest/ui': 5.0.3
+  vitest: 5.1.2
+  vite-plus: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  '@vitest/browser-playwright': 5.1.2
+  '@vitest/coverage-v8': 5.1.2
+  '@vitest/ui': 5.1.2
 
 allowBuilds:
   '@parcel/watcher': true
@@ -65,6 +65,8 @@ minimumReleaseAgeExclude:
   - postcss@8.5.23
   # Renovate security update: minimatch@11.0.1
   - minimatch@11.0.1
+  - tsrs
+  - '@tsrs/*'
 overrides:
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
