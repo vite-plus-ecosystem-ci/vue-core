@@ -65,6 +65,7 @@ minimumReleaseAgeExclude:
   - postcss@8.5.23
   # Renovate security update: minimatch@11.0.1
   - minimatch@11.0.1
+  - yuku
 overrides:
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
