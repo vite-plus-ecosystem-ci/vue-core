@@ -17,7 +17,7 @@ import {
 import { parse as babelParse } from '@babel/parser'
 import { traverseFast } from '@babel/types'
 import { type RawSourceMap, SourceMapConsumer } from 'source-map-js'
-import { expectTypeOf } from 'vitest'
+import { expectTypeOf } from 'vite-plus/test'
 
 function compile(template: string | RootNode, options: CompilerOptions = {}) {
   let { code } = _compile(template, {
