@@ -61,6 +61,9 @@ minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds carry no provenance and are brand new
   - vite-plus
   - '@voidzero-dev/*'
+  # Vue 3.6.0-rc.20, published today, resolves from the registry for dependents
+  - '@vue/*'
+  - vue
   # Renovate security update: postcss@8.5.23
   - postcss@8.5.23
   # Renovate security update: minimatch@11.0.1
