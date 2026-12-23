@@ -43,5 +43,10 @@
   },
   "peerDependencies": {
     "@vue/runtime-dom": "workspace:*"
+  },
+  "devDependencies": {
+    "@vitest/browser-playwright": "catalog:",
+    "playwright": "*",
+    "vitest": "catalog:"
   }
 }
